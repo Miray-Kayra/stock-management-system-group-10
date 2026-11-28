@@ -63,3 +63,7 @@ again with a clean database:
 docker compose down -v
 docker compose up
 ```
+## Group Members
+Miray KAYRA
+Fatma İlayda PEKŞEN
+
