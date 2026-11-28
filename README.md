@@ -65,6 +65,6 @@ docker compose up
 ```
 ## Group Members
 
-- Miray KAYRA
+- Miray Kayra GÜVEN
 - Fatma İlayda PEKŞEN
 
