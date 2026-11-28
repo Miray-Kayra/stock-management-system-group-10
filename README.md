@@ -64,6 +64,7 @@ docker compose down -v
 docker compose up
 ```
 ## Group Members
-Miray KAYRA
-Fatma İlayda PEKŞEN
+
+- Miray KAYRA
+- Fatma İlayda PEKŞEN
 
